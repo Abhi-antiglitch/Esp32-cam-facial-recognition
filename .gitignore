@@ -1,2 +1,23 @@
 face_detector.exe
 models/facefinder
+# Compiled files
+*.o
+*.a
+*.elf
+*.bin
+
+# Build folders
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
